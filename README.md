@@ -37,7 +37,7 @@
 
 Haz clic en el siguiente botón:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](URL_DEL_NOTEBOOK_EN_GITHUB)
+[![Open In Colab]([https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/github/alexguerreromkt-ux/ConnectaTel-Analysis/blob/main/S7%20Version-Estudiante-Project-ConnectaTel%20(1).ipynb))](URL_DEL_NOTEBOOK_EN_GITHUB)
 
 O:
 
