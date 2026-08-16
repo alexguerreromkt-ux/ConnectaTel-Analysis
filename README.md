@@ -36,8 +36,7 @@
 ## ▶ Cómo abrir el notebook en Google Colab
 
 Haz clic en el siguiente botón:
-
-[![Open In Colab]([https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/github/alexguerreromkt-ux/ConnectaTel-Analysis/blob/main/S7%20Version-Estudiante-Project-ConnectaTel%20(1).ipynb))](URL_DEL_NOTEBOOK_EN_GITHUB)
+https://colab.research.google.com/github/alexguerreromkt-ux/ConnectaTel-Analysis/blob/main/S7%20Version-Estudiante-Project-ConnectaTel%20(1).ipynb
 
 O:
 
